@@ -1,8 +1,8 @@
-# GitHub User Manual Part 1: 
+# GitHub User Manual Part 1  /  GitHub用户手册(第一課)<br><br>
+
 **GitHub Main function** is <u>Save & Share</u> whatever we are doing. It is more about for the cooperation during the process. It doesn’t matter whether is it a finished product or not. Sharing the work which is at any stages of the project, and anyone in future can join in the project and receive the entire project history via GitHub data base. <br><br>
 
-# GitHub用户手册(第一課)
-GitHub 的主要功能是「保存」和「分享」我们正在進行的項目/文檔。重要是为了保存在整個工作过程中紀錄。GitHub 可以分享项目中任何阶段的工作，将来任何人都可以（中途）加入项目，并通过GitHub 数据库接收整个项目進展历史。<br><br>
+**GitHub 的主要功能**是 <u>「保存」和「分享」</u> 我们正在進行的項目/文檔。重要是为了保存在整個工作过程中紀錄。GitHub 可以分享项目中任何阶段的工作，将来任何人都可以（中途）加入项目，并通过GitHub 数据库接收整个项目進展历史。<br><br>
 
 1 - Download GitHub Desktop at https://desktop.github.com/ <br>
 1 -下载GitHub桌面，请点击https://desktop.github.com/  <br>
